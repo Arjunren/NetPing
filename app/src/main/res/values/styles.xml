@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NetPing</string>
+    <style name="Theme.NetPing" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#0B1119</item>
+        <item name="android:colorAccent">#65E6BE</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
